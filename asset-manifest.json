@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Neural-Ninja-Initiative/Agri-Tech-Project.git/static/css/main.25fc1c37.css",
+    "main.js": "/Neural-Ninja-Initiative/Agri-Tech-Project.git/static/js/main.c089a454.js",
+    "static/js/453.3c0155e7.chunk.js": "/Neural-Ninja-Initiative/Agri-Tech-Project.git/static/js/453.3c0155e7.chunk.js",
+    "index.html": "/Neural-Ninja-Initiative/Agri-Tech-Project.git/index.html",
+    "main.25fc1c37.css.map": "/Neural-Ninja-Initiative/Agri-Tech-Project.git/static/css/main.25fc1c37.css.map",
+    "main.c089a454.js.map": "/Neural-Ninja-Initiative/Agri-Tech-Project.git/static/js/main.c089a454.js.map",
+    "453.3c0155e7.chunk.js.map": "/Neural-Ninja-Initiative/Agri-Tech-Project.git/static/js/453.3c0155e7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.25fc1c37.css",
+    "static/js/main.c089a454.js"
+  ]
+}
